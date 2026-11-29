@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kolapata Hotel and Restaurant | কলাপাতা হোটেল অ্যান্ড রেস্টুরেন্ট - Adabor, Dhaka</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            leaf: {
+              950: '#0D261B',
+              900: '#1B4332',
+              800: '#2D6A4F',
+              700: '#40916C',
+              100: '#D8F3DC',
+              50: '#F1FAF3',
+            },
+            saffron: {
+              600: '#B45309',
+              500: '#D97706',
+              400: '#F59E0B',
+              100: '#FEF3C7',
+              50: '#FFFBEB',
+            },
+            cream: '#FDFBF7',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            bengali: ['Hind Siliguri', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-cream text-stone-800 font-sans antialiased selection:bg-leaf-800 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-leaf-900/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-leaf-900 text-saffron-400 flex items-center justify-center shadow-md group-hover:bg-leaf-800 transition">
+            <!-- Banana Leaf SVG Icon -->
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 22c1.25-1.25 2.5-2.5 3.5-4 .83-1.25 1.5-2.5 2-4 .5-1.5.5-3 0-4.5-.5-1.5-1.5-3-3-4.5 2.5 0 5 .5 7.5 1.5 2.5 1 4.5 2.5 6 4.5 1.5 2 2.5 4.5 2.5 7 0 1.5-.5 3-1.5 4-1 1-2.5 1.5-4 1.5-2.5 0-5-1-7-2.5-2-1.5-3.5-3.5-4.5-6"/>
+              <path d="M6 18L18 6"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-extrabold text-lg sm:text-xl text-leaf-900 leading-tight tracking-tight">
+              Kolapata Hotel
+            </span>
+            <span class="block font-bengali text-xs sm:text-sm font-semibold text-leaf-800 leading-tight">
+              কলাপাতা হোটেল অ্যান্ড রেস্টুরেন্ট
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-700">
+          <a href="#home" class="hover:text-leaf-800 transition">Home</a>
+          <a href="#menu" class="hover:text-leaf-800 transition">Menu</a>
+          <a href="#services" class="hover:text-leaf-800 transition">Services</a>
+          <a href="#reviews" class="hover:text-leaf-800 transition">Reviews</a>
+          <a href="#location" class="hover:text-leaf-800 transition">Location & Hours</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Cart Trigger Button -->
+          <button id="open-cart-btn" type="button" class="relative p-2.5 sm:px-3.5 sm:py-2.5 rounded-xl bg-leaf-100 text-leaf-900 hover:bg-leaf-800 hover:text-white transition font-semibold text-sm flex items-center gap-2" aria-label="View Order List">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="hidden sm:inline">Order List</span>
+            <span id="cart-badge" class="inline-flex items-center justify-center px-2 py-0.5 text-xs font-bold rounded-full bg-saffron-500 text-white">0</span>
+          </button>
+
+          <!-- Direct Call CTA -->
+          <a href="tel:+8801821519405" class="px-4 py-2.5 rounded-xl bg-leaf-900 hover:bg-leaf-800 text-white font-semibold text-sm shadow-sm transition flex items-center gap-2">
+            <svg class="w-4 h-4 text-saffron-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <span class="hidden lg:inline">01821-519405</span>
+            <span class="lg:hidden">Call</span>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-leaf-900 hover:bg-leaf-100 transition" aria-label="Toggle Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-leaf-900/10 space-y-2">
+        <a href="#home" class="block px-3 py-2 rounded-xl font-semibold text-stone-700 hover:bg-leaf-100 hover:text-leaf-900">Home</a>
+        <a href="#menu" class="block px-3 py-2 rounded-xl font-semibold text-stone-700 hover:bg-leaf-100 hover:text-leaf-900">Menu / মেনু</a>
+        <a href="#services" class="block px-3 py-2 rounded-xl font-semibold text-stone-700 hover:bg-leaf-100 hover:text-leaf-900">Services</a>
+        <a href="#reviews" class="block px-3 py-2 rounded-xl font-semibold text-stone-700 hover:bg-leaf-100 hover:text-leaf-900">Customer Reviews</a>
+        <a href="#location" class="block px-3 py-2 rounded-xl font-semibold text-stone-700 hover:bg-leaf-100 hover:text-leaf-900">Location & Hours</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-leaf-950 via-leaf-900 to-leaf-800 text-white py-14 sm:py-20 lg:py-24">
+    <!-- Subtle Decorative Leaf Pattern -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+        <path d="M10 90 Q 50 10 90 90" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+        <circle cx="50" cy="50" r="35" stroke="#D8F3DC" stroke-width="0.8" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Google Rating & Open Status Pill -->
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-sm font-semibold">
+              <span class="text-saffron-400">★★★★☆</span>
+              <span>4.0</span>
+              <span class="text-leaf-100 text-xs">(20 Google Reviews)</span>
+            </div>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Open Daily · Closes 11:00 PM</span>
+            </div>
+          </div>
+
+          <!-- Restaurant Title -->
+          <div>
+            <p class="font-bengali text-saffron-400 text-xl sm:text-2xl font-bold mb-1">
+              কলাপাতা হোটেল অ্যান্ড রেস্টুরেন্ট
+            </p>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              Kolapata Hotel and Restaurant
+            </h1>
+            <p class="mt-4 text-base sm:text-lg text-leaf-100/90 max-w-2xl leading-relaxed">
+              Authentic Bengali homestyle meals, aromatic Bhuna Khichuri, Beef Kala Bhuna, and fresh river fish curries served warm in the heart of <strong class="text-white">Adabor, Dhaka</strong>.
+            </p>
+          </div>
+
+          <!-- Service Availability Badges (Exact from Screenshot) -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-leaf-800/80 border border-leaf-700 text-sm font-medium text-white">
+              <svg class="w-4 h-4 text-saffron-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Dine-in
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-leaf-800/80 border border-leaf-700 text-sm font-medium text-white">
+              <svg class="w-4 h-4 text-saffron-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Takeaway
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-leaf-800/80 border border-leaf-700 text-sm font-medium text-white">
+              <svg class="w-4 h-4 text-saffron-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Delivery
+            </span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#menu" class="px-7 py-4 rounded-2xl bg-saffron-500 hover:bg-saffron-400 text-leaf-950 font-bold text-base shadow-lg shadow-saffron-500/20 transition text-center flex items-center justify-center gap-2">
+              <span>Explore Full Menu</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="tel:+8801821519405" class="px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition text-center flex items-center justify-center gap-2">
+              <svg class="w-5 h-5 text-saffron-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>Order / Call: 01821-519405</span>
+            </a>
+          </div>
+
+          <!-- Address Quick Strip -->
+          <div class="pt-2 flex items-start sm:items-center gap-2 text-sm text-leaf-100/90">
+            <svg class="w-5 h-5 text-saffron-400 shrink-0 mt-0.5 sm:mt-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span>Q9F5+CH2, Adabor Main Rd, Road No. 02, Adabor, Dhaka 1216</span>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-cream text-stone-800 p-5 sm:p-6 shadow-2xl border-4 border-leaf-700/40">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-leaf-900">
+              <img
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80"
+                alt="Traditional Bengali Meal Platter at Kolapata Hotel and Restaurant"
+                onerror="this.src='https://placehold.co/800x600/1B4332/F59E0B?text=Kolapata+Bengali+Platter'"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-white">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-saffron-500 text-leaf-950 font-bold text-xs uppercase tracking-wider mb-1.5">
+                  House Signature • কলাপাতা স্পেশাল
+                </span>
+                <h2 class="text-xl font-bold leading-snug">Traditional Kolapata Rice & Bhorta Platter</h2>
+                <p class="text-xs text-stone-200 mt-0.5">Steamed Miniket Rice, 5 Types of Bhorta, Thick Dal & Beef Bhuna</p>
+              </div>
+            </div>
+
+            <!-- Quick Info Cards Inside Hero Card -->
+            <div class="grid grid-cols-2 gap-3 mt-4">
+              <div class="p-3.5 rounded-2xl bg-leaf-50 border border-leaf-900/10">
+                <p class="text-xs font-semibold text-leaf-800 uppercase tracking-wide">Daily Hours</p>
+                <p class="text-sm font-bold text-leaf-950 mt-0.5">Open · Closes 11 PM</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-saffron-50 border border-saffron-500/20">
+                <p class="text-xs font-semibold text-saffron-600 uppercase tracking-wide">Direct Hotline</p>
+                <a href="tel:+8801821519405" class="text-sm font-bold text-leaf-950 hover:text-saffron-600 mt-0.5 block">
+                  01821-519405
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Highlights Section -->
+  <section id="services" class="py-14 sm:py-16 bg-white border-b border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Our Hospitality • আমাদের সেবা</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-leaf-950 mt-1">Fresh Homestyle Bengali Meals Every Day</h2>
+        <p class="text-sm sm:text-base text-stone-600 mt-2">
+          Whether you dine in with family and colleagues or order hot takeaway in Adabor & Mohammadpur, we serve authentic taste at honest prices.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Dine-in -->
+        <div class="p-6 rounded-3xl bg-cream border border-leaf-900/10 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-leaf-900 text-saffron-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-leaf-950">Comfortable Dine-in</h3>
+          <p class="font-bengali text-sm font-semibold text-leaf-800 mb-2">বসে খাওয়ার সুব্যবস্থা</p>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Clean, welcoming seating right on Adabor Main Road (Road No. 02) for breakfast, lunch, and dinner until 11:00 PM.
+          </p>
+        </div>
+
+        <!-- Takeaway -->
+        <div class="p-6 rounded-3xl bg-cream border border-leaf-900/10 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-saffron-500 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-leaf-950">Quick Takeaway</h3>
+          <p class="font-bengali text-sm font-semibold text-leaf-800 mb-2">দ্রুত পার্সেল সার্ভিস</p>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Hygienic foil and food-grade packaging so your rice, curry, and bhorta stay piping hot until you reach home or office.
+          </p>
+        </div>
+
+        <!-- Local Delivery -->
+        <div class="p-6 rounded-3xl bg-cream border border-leaf-900/10 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-leaf-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-leaf-950">Local Home Delivery</h3>
+          <p class="font-bengali text-sm font-semibold text-leaf-800 mb-2">আদাবর ও মোহাম্মদপুর ডেলিভারি</p>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Build your order right here on our website and send it instantly via WhatsApp or call <strong class="text-leaf-900">01821-519405</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section id="menu" class="py-16 sm:py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Authentic Flavors • আজকের মেনু</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-leaf-950 mt-1">
+            Our Traditional Menu <span class="font-bengali text-leaf-800 text-2xl sm:text-3xl">(খাবারের তালিকা)</span>
+          </h2>
+          <p class="text-sm sm:text-base text-stone-600 mt-2 max-w-2xl">
+            Select your favorite dishes below to build your Dine-in, Takeaway, or Delivery order list.
+          </p>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full md:w-72">
+          <input
+            id="menu-search"
+            type="text"
+            placeholder="Search khichuri, beef, fish..."
+            class="w-full pl-10 pr-4 py-3 rounded-2xl bg-white border border-stone-300 focus:border-leaf-800 focus:ring-2 focus:ring-leaf-800/20 outline-none text-sm"
+          />
+          <svg class="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div id="category-tabs" class="flex flex-wrap gap-2.5 mb-8">
+        <button data-category="all" class="category-btn active px-4 py-2.5 rounded-2xl text-sm font-bold bg-leaf-900 text-white shadow-sm transition">
+          All Items
+        </button>
+        <button data-category="breakfast" class="category-btn px-4 py-2.5 rounded-2xl text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-leaf-800 transition">
+          Morning Breakfast / নাস্তা
+        </button>
+        <button data-category="lunch" class="category-btn px-4 py-2.5 rounded-2xl text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-leaf-800 transition">
+          Rice & Bhorta / ভাত ও ভর্তা
+        </button>
+        <button data-category="meat" class="category-btn px-4 py-2.5 rounded-2xl text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-leaf-800 transition">
+          Beef & Mutton / মাংস স্পেশাল
+        </button>
+        <button data-category="fish" class="category-btn px-4 py-2.5 rounded-2xl text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-leaf-800 transition">
+          Fish & Curry / মাছের তরকারি
+        </button>
+        <button data-category="drinks" class="category-btn px-4 py-2.5 rounded-2xl text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-leaf-800 transition">
+          Sweets & Drinks / মিষ্টি ও পানীয়
+        </button>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section (Based on 4.0 Stars / 20 Google Reviews) -->
+  <section id="reviews" class="py-16 sm:py-20 bg-leaf-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-400">Google Maps Verified Rating</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">What Our Regular Guests Say</h2>
+          <p class="text-leaf-100/80 text-sm sm:text-base mt-2">
+            Trusted by Adabor locals, students, and office-goers for fresh everyday Bengali meals.
+          </p>
+        </div>
+
+        <!-- Rating Summary Card -->
+        <div class="flex items-center gap-4 px-6 py-4 rounded-3xl bg-white/10 border border-white/15 backdrop-blur-sm">
+          <div class="text-4xl font-extrabold text-saffron-400">4.0</div>
+          <div>
+            <div class="text-saffron-400 text-lg tracking-wider">★★★★☆</div>
+            <p class="text-xs text-leaf-100 font-medium">Based on 20 Google Reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="p-6 rounded-3xl bg-leaf-900/70 border border-leaf-700/40 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-saffron-400 text-sm">★★★★★</span>
+              <span class="text-xs text-leaf-100/60">Local Guide · Adabor</span>
+            </div>
+            <p class="text-sm text-leaf-50 leading-relaxed">
+              "Their morning Bhuna Khichuri with Dim Bhuna and Paratha-Dal-Bhaji is unbeatable in Adabor Main Road area. Very reasonable pricing and fast service."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-saffron-500 text-leaf-950 font-bold flex items-center justify-center text-sm">TH</div>
+            <div>
+              <p class="text-sm font-bold">Tanvir Hasan</p>
+              <p class="text-xs text-leaf-100/70">Dine-in · Breakfast</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="p-6 rounded-3xl bg-leaf-900/70 border border-leaf-700/40 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-saffron-400 text-sm">★★★★☆</span>
+              <span class="text-xs text-leaf-100/60">Verified Diner</span>
+            </div>
+            <p class="text-sm text-leaf-50 leading-relaxed">
+              "Authentic Bengali homestyle lunch! Their Shutki Bhorta, Alu Bhorta, and Beef Bhuna taste just like home cooking. Great spot for daily lunch."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-leaf-700 text-white font-bold flex items-center justify-center text-sm">SR</div>
+            <div>
+              <p class="text-sm font-bold">Sadia Rahman</p>
+              <p class="text-xs text-leaf-100/70">Takeaway · Lunch</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="p-6 rounded-3xl bg-leaf-900/70 border border-leaf-700/40 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-saffron-400 text-sm">★★★★☆</span>
+              <span class="text-xs text-leaf-100/60">Mohammadpur Resident</span>
+            </div>
+            <p class="text-sm text-leaf-50 leading-relaxed">
+              "Conveniently located near Road No. 02, Adabor. Open till 11 PM which makes it super helpful when we need fresh dinner parcel late at night."
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/10 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-saffron-400 text-leaf-950 font-bold flex items-center justify-center text-sm">MA</div>
+            <div>
+              <p class="text-sm font-bold">Mahmudul Alam</p>
+              <p class="text-xs text-leaf-100/70">Delivery · Dinner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location, Hours & Inquiry Section -->
+  <section id="location" class="py-16 sm:py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-saffron-600">Visit or Contact Us • ঠিকানা ও যোগাযোগ</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-leaf-950 mt-1">Find Kolapata Hotel & Restaurant</h2>
+        <p class="text-sm sm:text-base text-stone-600 mt-2">
+          Located at the corner of Adabor Main Road & Road No. 02, Adabor, Dhaka 1216.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Contact Details & Embedded Map (7 Columns) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Address Card -->
+            <div class="p-5 rounded-3xl bg-white border border-stone-200/80 shadow-sm">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-10 h-10 rounded-xl bg-leaf-100 text-leaf-900 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <h3 class="font-bold text-leaf-950">Exact Location</h3>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                Q9F5+CH2, Adabor Main Rd,<br />
+                Road No. 02, Adabor, Dhaka 1216
+              </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Kolapata+Hotel+and+Restaurant+Adabor+Main+Rd+Dhaka+1216"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 mt-3 text-xs font-bold text-leaf-800 hover:text-saffron-600 transition"
+              >
+                <span>Open in Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
+
+            <!-- Hours & Phone Card -->
+            <div class="p-5 rounded-3xl bg-white border border-stone-200/80 shadow-sm">
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-10 h-10 rounded-xl bg-saffron-100 text-saffron-600 flex items-center justify-center">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="font-bold text-leaf-950">Hours & Hotline</h3>
+              </div>
+              <p class="text-sm text-emerald-700 font-semibold">Open Daily · Closes 11:00 PM</p>
+              <p class="text-xs text-stone-500 mt-0.5">Breakfast, Lunch & Dinner</p>
+              <div class="mt-3 pt-2.5 border-t border-stone-100 flex items-center justify-between">
+                <a href="tel:+8801821519405" class="text-sm font-extrabold text-leaf-900 hover:text-saffron-600">
+                  📞 01821-519405
+                </a>
+                <a
+                  href="https://wa.me/8801821519405?text=Assalamu%20Alaikum%20Kolapata%20Hotel%20and%20Restaurant,%20I%20would%20like%20to%20place%20an%20order."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="rounded-3xl overflow-hidden border border-stone-200 shadow-sm bg-white">
+            <iframe
+              title="Kolapata Hotel and Restaurant Adabor Map"
+              src="https://maps.google.com/maps?q=Kolapata%20Hotel%20and%20Restaurant%20Adabor%20Main%20Rd%20Dhaka%201216&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-72 sm:h-80 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Quick Table Booking / Catering Inquiry Form (5 Columns) -->
+        <div class="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-white border border-stone-200/80 shadow-md">
+          <h3 class="text-xl font-extrabold text-leaf-950">Table Reservation / Bulk Order</h3>
+          <p class="font-bengali text-sm font-medium text-leaf-800 mt-0.5">টেবিল বুকিং অথবা অফিস লাঞ্চ অর্ডারের জন্য মেসেজ দিন</p>
+
+          <form id="inquiry-form" class="mt-5 space-y-4">
+            <div>
+              <label for="guest-name" class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1">Your Name *</label>
+              <input id="guest-name" type="text" required placeholder="e.g., Rafiqul Islam" class="w-full px-4 py-3 rounded-2xl bg-cream border border-stone-300 focus:border-leaf-800 outline-none text-sm" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="guest-phone" class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1">Phone Number *</label>
+                <input id="guest-phone" type="tel" required placeholder="01XXX-XXXXXX" class="w-full px-4 py-3 rounded-2xl bg-cream border border-stone-300 focus:border-leaf-800 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="service-type" class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1">Service Type</label>
+                <select id="service-type" class="w-full px-4 py-3 rounded-2xl bg-cream border border-stone-300 focus:border-leaf-800 outline-none text-sm">
+                  <option value="Dine-in Table">Dine-in Table</option>
+                  <option value="Takeaway Parcel">Takeaway Parcel</option>
+                  <option value="Home Delivery">Home Delivery (Adabor)</option>
+                  <option value="Office / Event Catering">Office / Event Catering</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="guest-notes" class="block text-xs font-bold uppercase tracking-wide text-stone-600 mb-1">Details / Preferred Time</label>
+              <textarea id="guest-notes" rows="3" placeholder="Number of guests, food items, or delivery address in Adabor..." class="w-full px-4 py-3 rounded-2xl bg-cream border border-stone-300 focus:border-leaf-800 outline-none text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-leaf-900 hover:bg-leaf-800 text-white font-bold text-sm shadow-md transition">
+              Send Request via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-leaf-950 text-leaf-100 border-t border-leaf-800/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <div>
+          <h4 class="text-lg font-extrabold text-white">Kolapata Hotel and Restaurant</h4>
+          <p class="font-bengali text-saffron-400 font-semibold text-sm mt-0.5">কলাপাতা হোটেল অ্যান্ড রেস্টুরেন্ট</p>
+          <p class="text-xs text-leaf-100/75 mt-3 leading-relaxed">
+            Serving fresh, hygienic, and authentic Bangladeshi meals in Adabor, Dhaka. Rated 4.0★ on Google Maps.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-leaf-100/80">
+            <li><a href="#home" class="hover:text-saffron-400 transition">Home</a></li>
+            <li><a href="#menu" class="hover:text-saffron-400 transition">Food Menu</a></li>
+            <li><a href="#services" class="hover:text-saffron-400 transition">Dine-in, Takeaway & Delivery</a></li>
+            <li><a href="#location" class="hover:text-saffron-400 transition">Directions & Hours</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white mb-3">Contact & Hours</h4>
+          <p class="text-sm text-leaf-100/80">Q9F5+CH2, Adabor Main Rd, Road No. 02, Dhaka 1216</p>
+          <p class="text-sm text-emerald-300 font-semibold mt-1">Open Daily · Closes 11:00 PM</p>
+          <a href="tel:+8801821519405" class="inline-block mt-2 text-base font-bold text-saffron-400 hover:underline">
+            Call: 01821-519405
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-leaf-100/60">
+        <p>© 2026 Kolapata Hotel and Restaurant (কলাপাতা হোটেল অ্যান্ড রেস্টুরেন্ট). All rights reserved.</p>
+        <p>Adabor, Dhaka 1216, Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Order / Takeaway Cart Drawer -->
+  <div id="cart-modal" class="fixed inset-0 z-50 hidden">
+    <div id="cart-backdrop" class="absolute inset-0 bg-black/60 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-cream shadow-2xl flex flex-col justify-between p-6">
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between pb-4 border-b border-stone-200">
+        <div>
+          <h3 class="text-lg font-extrabold text-leaf-950">Your Order Summary</h3>
+          <p class="text-xs text-stone-500">Kolapata Hotel & Restaurant · 01821-519405</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="p-2 rounded-xl hover:bg-stone-200/70 text-stone-600" aria-label="Close Order List">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto py-4 space-y-3">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Drawer Footer -->
+      <div class="pt-4 border-t border-stone-200 space-y-3">
+        <div class="flex items-center justify-between text-base font-extrabold text-leaf-950">
+          <span>Estimated Total:</span>
+          <span id="cart-total">৳ 0</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button id="copy-order-btn" type="button" class="py-3 px-3 rounded-2xl bg-leaf-100 hover:bg-leaf-200 text-leaf-900 font-bold text-xs sm:text-sm transition">
+            Copy Order List
+          </button>
+          <a id="whatsapp-order-btn" href="https://wa.me/8801821519405" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm text-center transition">
+            Order on WhatsApp
+          </a>
+        </div>
+        <a href="tel:+8801821519405" class="block w-full py-3 rounded-2xl bg-leaf-900 hover:bg-leaf-800 text-white font-bold text-sm text-center transition">
+          Call Restaurant: 01821-519405
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-leaf-950 text-white text-sm font-semibold shadow-xl border border-saffron-400/40">
+    Message here
+  </div>
+
+  <script>
+    // Authentic Bangladeshi Restaurant Menu Data
+    const menuItems = [
+      {
+        id: 1,
+        name: "Bhuna Khichuri with Egg Bhuna",
+        bengali: "ভুনা খিচুড়ি ও ডিম ভুনা",
+        category: "breakfast",
+        price: 90,
+        badge: "Morning Favorite",
+        desc: "Aromatic chinigura rice cooked with roasted moong dal, served with spicy egg bhuna & salad.",
+        img: "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 2,
+        name: "Paratha, Dal & Mixed Vegetable Platter",
+        bengali: "পরোটা, ডাল ও সবজি নাস্তা",
+        category: "breakfast",
+        price: 60,
+        badge: "Daily Breakfast",
+        desc: "2 flaky handmade parathas served hot with thick chana dal and homestyle mixed vegetables.",
+        img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 3,
+        name: "Kolapata 5-Bhorta & Steamed Rice Platter",
+        bengali: "কলাপাতা স্পেশাল ভাত ও ৫ পদের ভর্তা",
+        category: "lunch",
+        price: 120,
+        badge: "Signature",
+        desc: "Steamed Miniket rice, thick musur dal, Alu, Shutki, Begun, Tomato & Coriander bhorta.",
+        img: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 4,
+        name: "Plain Steamed Rice & Thick Musur Dal",
+        bengali: "সাদা ভাত ও ঘন মসুর ডাল",
+        category: "lunch",
+        price: 50,
+        badge: "Everyday",
+        desc: "Freshly steamed Bangladeshi Miniket rice served with lemon, green chili, and homestyle dal.",
+        img: "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 5,
+        name: "Traditional Beef Kala Bhuna",
+        bengali: "ঐতিহ্যবাহী গরুর কালা ভুনা",
+        category: "meat",
+        price: 220,
+        badge: "Bestseller",
+        desc: "Slow-cooked tender beef cubes roasted with traditional Bangladeshi spices and mustard oil.",
+        img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 6,
+        name: "Mutton Rezala / Bhuna",
+        bengali: "খাসির মাংসের ভুনা",
+        category: "meat",
+        price: 260,
+        badge: "Special",
+        desc: "Rich, aromatic mutton curry slow-simmered until melt-in-the-mouth tender.",
+        img: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 7,
+        name: "Sonali Chicken Jhol (Homestyle Curry)",
+        bengali: "সোনালী মুরগির ঝোল",
+        category: "meat",
+        price: 150,
+        badge: "Popular",
+        desc: "Farm-fresh Sonali chicken cooked with potatoes in a comforting, spiced gravy.",
+        img: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 8,
+        name: "Rui Fish Bhuna (River Carp Curry)",
+        bengali: "রুই মাছের দোপেঁয়াজা / ভুনা",
+        category: "fish",
+        price: 140,
+        badge: "Fresh Catch",
+        desc: "Pan-seared river Rui steak simmered in rich onion, tomato, and roasted cumin gravy.",
+        img: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 9,
+        name: "Shorshe Ilish (Hilsa in Mustard Gravy)",
+        bengali: "সরিষা ইলিশ",
+        category: "fish",
+        price: 280,
+        badge: "Chef's Choice",
+        desc: "Authentic Padma-style Hilsa fish steamed in pungent mustard paste and green chilies.",
+        img: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 10,
+        name: "Bogra Mishti Doi (Sweet Yogurt)",
+        bengali: "বগুড়ার মিষ্টি দই",
+        category: "drinks",
+        price: 60,
+        badge: "Dessert",
+        desc: "Creamy, caramelized clay-pot sweet yogurt—the perfect finish to a spicy Bengali meal.",
+        img: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        id: 11,
+        name: "Spiced Borhani / Mint Lassi",
+        bengali: "স্পেশাল বোরহানি / লাচ্ছি",
+        category: "drinks",
+        price: 50,
+        badge: "Refreshing",
+        desc: "Chilled yogurt drink blended with fresh mint, roasted cumin, and rock salt.",
+        img: "https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=600&q=80"
+      }
+    ];
+
+    // State
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let cart = [];
+
+    // DOM Elements
+    const menuGrid = document.getElementById('menu-grid');
+    const categoryBtns = document.querySelectorAll('.category-btn');
+    const searchInput = document.getElementById('menu-search');
+    const cartModal = document.getElementById('cart-modal');
+    const cartBackdrop = document.getElementById('cart-backdrop');
+    const openCartBtn = document.getElementById('open-cart-btn');
+    const closeCartBtn = document.getElementById('close-cart-btn');
+    const cartItemsContainer = document.getElementById('cart-items-container');
+    const cartTotalEl = document.getElementById('cart-total');
+    const cartBadgeEl = document.getElementById('cart-badge');
+    const whatsappOrderBtn = document.getElementById('whatsapp-order-btn');
+    const copyOrderBtn = document.getElementById('copy-order-btn');
+    const toastEl = document.getElementById('toast');
+
+    // Toast Helper
+    function showToast(message) {
+      toastEl.textContent = message;
+      toastEl.classList.remove('hidden');
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        toastEl.classList.add('hidden');
+      }, 2600);
+    }
+
+    // Render Menu Cards
+    function renderMenu() {
+      const filtered = menuItems.filter(item => {
+        const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
+        const q = searchQuery.toLowerCase().trim();
+        const matchesSearch =
+          !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.bengali.includes(q) ||
+          item.desc.toLowerCase().includes(q);
+        return matchesCategory && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        menuGrid.innerHTML = `
+          <div class="col-span-full text-center py-12 bg-white rounded-3xl border border-stone-200">
+            <p class="text-lg font-bold text-stone-700">No dishes matched "${searchQuery}"</p>
+            <p class="text-sm text-stone-500 mt-1">Try another keyword or reset category filter.</p>
+          </div>
+        `;
+        return;
+      }
+
+      menuGrid.innerHTML = filtered
+        .map(
+          item => `
+        <article class="bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-sm hover:shadow-xl transition flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[16/10] bg-leaf-900 overflow-hidden">
+              <img
+                src="${item.img}"
+                alt="${item.name}"
+                onerror="this.src='https://placehold.co/600x380/1B4332/F59E0B?text=${encodeURIComponent(item.name)}'"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-xl bg-leaf-950/85 text-saffron-400 text-xs font-bold backdrop-blur-xs">
+                ${item.badge}
+              </span>
+              <span class="absolute bottom-3 right-3 px-3 py-1 rounded-xl bg-saffron-500 text-leaf-950 text-sm font-extrabold shadow">
+                ৳ ${item.price}
+              </span>
+            </div>
+            <div class="p-5">
+              <p class="font-bengali text-sm font-bold text-leaf-800">${item.bengali}</p>
+              <h3 class="text-lg font-extrabold text-leaf-950 leading-snug mt-0.5">${item.name}</h3>
+              <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">${item.desc}</p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-1">
+            <button
+              type="button"
+              onclick="addToCart(${item.id})"
+              class="w-full py-3 px-4 rounded-2xl bg-leaf-50 hover:bg-leaf-900 text-leaf-900 hover:text-white border border-leaf-900/15 font-bold text-sm transition flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+              <span>Add to Order List</span>
+            </button>
+          </div>
+        </article>
+      `
+        )
+        .join('');
+    }
+
+    // Cart Operations
+    function addToCart(id) {
+      const product = menuItems.find(i => i.id === id);
+      if (!product) return;
+      const existing = cart.find(i => i.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+      showToast(`Added "${product.name}" to your order list!`);
+    }
+
+    function changeQty(id, delta) {
+      const index = cart.findIndex(i => i.id === id);
+      if (index === -1) return;
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      cartBadgeEl.textContent = totalItems;
+      cartTotalEl.textContent = `৳ ${totalPrice}`;
+
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = `
+          <div class="text-center py-14 px-4">
+            <p class="text-base font-bold text-stone-700">Your order list is empty</p>
+            <p class="text-xs text-stone-500 mt-1">Add dishes from the menu to calculate total and order via phone or WhatsApp.</p>
+          </div>
+        `;
+        whatsappOrderBtn.href =
+          'https://wa.me/8801821519405?text=Assalamu%20Alaikum%20Kolapata%20Hotel%20and%20Restaurant,%20I%20want%20to%20place%20an%20order.';
+        return;
+      }
+
+      cartItemsContainer.innerHTML = cart
+        .map(
+          item => `
+        <div class="p-3.5 rounded-2xl bg-white border border-stone-200 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <p class="text-sm font-bold text-leaf-950 truncate">${item.name}</p>
+            <p class="text-xs text-stone-500">৳ ${item.price} × ${item.qty} = <strong class="text-leaf-900">৳ ${item.price * item.qty}</strong></p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="changeQty(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-stone-100 hover:bg-stone-200 font-bold text-stone-700">-</button>
+            <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
+            <button type="button" onclick="changeQty(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-leaf-100 hover:bg-leaf-200 font-bold text-leaf-900">+</button>
+          </div>
+        </div>
+      `
+        )
+        .join('');
+
+      const orderSummaryText = buildOrderText(totalPrice);
+      whatsappOrderBtn.href = `https://wa.me/8801821519405?text=${encodeURIComponent(orderSummaryText)}`;
+    }
+
+    function buildOrderText(totalPrice) {
+      if (cart.length === 0) return 'Order Inquiry - Kolapata Hotel and Restaurant (01821-519405)';
+      const lines = cart.map(item => `• ${item.name} (${item.qty}x) - ৳${item.price * item.qty}`);
+      return `Assalamu Alaikum Kolapata Hotel & Restaurant,\nI would like to order:\n${lines.join('\n')}\nTotal: ৳${totalPrice}\nAddress/Table: `;
+    }
+
+    // Event Listeners
+    categoryBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        categoryBtns.forEach(b => {
+          b.classList.remove('bg-leaf-900', 'text-white', 'shadow-sm');
+          b.classList.add('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+        });
+        btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-stone-200');
+        btn.classList.add('bg-leaf-900', 'text-white', 'shadow-sm');
+        activeCategory = btn.dataset.category;
+        renderMenu();
+      });
+    });
+
+    searchInput.addEventListener('input', e => {
+      searchQuery = e.target.value;
+      renderMenu();
+    });
+
+    openCartBtn.addEventListener('click', () => cartModal.classList.remove('hidden'));
+    closeCartBtn.addEventListener('click', () => cartModal.classList.add('hidden'));
+    cartBackdrop.addEventListener('click', () => cartModal.classList.add('hidden'));
+
+    copyOrderBtn.addEventListener('click', () => {
+      const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const text = buildOrderText(totalPrice);
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+      showToast('Order list copied! You can paste it anywhere.');
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Inquiry Form -> WhatsApp Redirect
+    document.getElementById('inquiry-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('guest-name').value.trim();
+      const phone = document.getElementById('guest-phone').value.trim();
+      const service = document.getElementById('service-type').value;
+      const notes = document.getElementById('guest-notes').value.trim();
+
+      const msg = `Assalamu Alaikum Kolapata Hotel & Restaurant,\nName: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${notes || 'N/A'}`;
+      window.open(`https://wa.me/8801821519405?text=${encodeURIComponent(msg)}`, '_blank');
+      showToast('Opening WhatsApp to send your request...');
+    });
+
+    // Initialize
+    renderMenu();
+    updateCartUI();
+  </script>
+</body>
+</html>
